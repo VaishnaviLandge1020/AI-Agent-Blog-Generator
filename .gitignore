@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+
+research_output.txt
+analysis_output.txt
+generated_blog.txt
